@@ -1,0 +1,219 @@
+{
+  "site": {
+    "name": "43-maktab",
+    "fullName": "Buxoro viloyati 43-umumiy o‘rta ta’lim maktabi",
+    "tagline": "Bilim — kelajak poydevori"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Maktab haqida",
+    "leadership": "Rahbariyat",
+    "teachers": "O‘qituvchilar",
+    "news": "Yangiliklar",
+    "events": "Tadbirlar",
+    "admission": "Qabul",
+    "students": "O‘quvchilarga",
+    "parents": "Ota-onalarga",
+    "infrastructure": "Infratuzilma",
+    "gallery": "Galereya",
+    "documents": "Hujjatlar",
+    "contact": "Aloqa",
+    "faq": "Savollar",
+    "menu": "Menyu",
+    "groups": {
+      "school": "Maktab",
+      "education": "Ta’lim",
+      "press": "Matbuot",
+      "info": "Ma’lumot"
+    }
+  },
+  "common": {
+    "readMore": "Batafsil",
+    "more": "Yana",
+    "all": "Barchasi",
+    "search": "Qidirish",
+    "filter": "Saralash",
+    "send": "Yuborish",
+    "viewOnMap": "Xaritada ko‘rish",
+    "call": "Qo‘ng‘iroq",
+    "backHome": "Bosh sahifaga qaytish",
+    "loading": "Yuklanmoqda…",
+    "category": "Toifa",
+    "date": "Sana",
+    "noResults": "Natija topilmadi",
+    "page": "Sahifa",
+    "placeholderNote": "Namuna ma’lumot — aniqlashtirilishi kerak"
+  },
+  "a11y": {
+    "title": "Maxsus imkoniyatlar",
+    "fontSize": "Shrift o‘lchami",
+    "fontNormal": "Oddiy",
+    "fontLarge": "Katta",
+    "fontXl": "Juda katta",
+    "contrast": "Yuqori kontrast",
+    "grayscale": "Kulrang rejim",
+    "theme": "Qorong‘i rejim",
+    "reset": "Tiklash",
+    "open": "Maxsus imkoniyatlar panelini ochish",
+    "skip": "Asosiy kontentga o‘tish"
+  },
+  "home": {
+    "heroBadge": "1991-yildan buyon",
+    "heroCtaAbout": "Maktab haqida",
+    "heroCtaContact": "Biz bilan bog‘lanish",
+    "statsTitle": "Raqamlarda maktab",
+    "directorTitle": "Direktor murojaati",
+    "directorText": "Hurmatli ota-onalar va aziz o‘quvchilar! 43-maktab jamoasi har bir bolaning bilim olishi, kamol topishi va xavfsiz muhitda tahsil olishi uchun xizmat qiladi. Sizni hamkorlikka va saytimiz bilan tanishishga taklif etamiz.",
+    "newsTitle": "So‘nggi yangiliklar",
+    "newsAll": "Barcha yangiliklar",
+    "eventsTitle": "Yaqin tadbirlar",
+    "eventsAll": "Tadbirlar kalendari",
+    "galleryTitle": "Maktab hayotidan lavhalar",
+    "galleryAll": "Galereyaga o‘tish",
+    "contactTitle": "Bog‘lanish uchun",
+    "contactText": "Savollaringiz bo‘lsa — qo‘ng‘iroq qiling yoki murojaat qoldiring."
+  },
+  "footer": {
+    "aboutTitle": "Maktab haqida",
+    "aboutText": "Buxoro viloyatidagi 43-umumiy o‘rta ta’lim maktabi — bilim, tarbiya va inklyuziv muhit maskani.",
+    "linksTitle": "Tezkor havolalar",
+    "contactTitle": "Aloqa",
+    "mapTitle": "Manzil",
+    "rights": "Barcha huquqlar himoyalangan.",
+    "madeNote": "Rasmiy axborot sayti"
+  },
+  "pages": {
+    "about": {
+      "title": "Maktab haqida",
+      "lead": "Tariximiz, maqsadimiz va qadriyatlarimiz",
+      "historyTitle": "Tariximiz",
+      "missionTitle": "Missiya va qadriyatlar",
+      "mission": "Har bir o‘quvchiga sifatli, zamonaviy va inklyuziv ta’lim berish, uni vatanparvar, bilimli va mustaqil fikrlaydigan shaxs sifatida voyaga yetkazish.",
+      "values": {
+        "quality": "Sifatli ta’lim",
+        "qualityText": "Zamonaviy metodikalar va malakali o‘qituvchilar.",
+        "inclusive": "Inklyuzivlik",
+        "inclusiveText": "Pandus, taktil yo‘laklar — har bir bola uchun qulaylik.",
+        "safety": "Xavfsizlik",
+        "safetyText": "Nazorat, turniket va tartib-intizom.",
+        "respect": "Hurmat",
+        "respectText": "Milliy qadriyatlar va o‘zaro hurmat muhiti."
+      }
+    },
+    "leadership": {
+      "title": "Rahbariyat",
+      "lead": "Maktab ma’muriyati bilan tanishing",
+      "reception": "Qabul kunlari",
+      "receptionValue": "Dushanba–Juma, 09:00–17:00 [aniqlashtiriladi]"
+    },
+    "teachers": {
+      "title": "O‘qituvchilar",
+      "lead": "Pedagogik jamoamiz",
+      "searchPlaceholder": "F.I.Sh. yoki fan bo‘yicha qidirish…",
+      "colName": "F.I.Sh.",
+      "colSubject": "Fan",
+      "colCategory": "Toifa",
+      "colExperience": "Staj (yil)"
+    },
+    "news": {
+      "title": "Yangiliklar",
+      "lead": "Maktab yangiliklari va e’lonlari"
+    },
+    "events": {
+      "title": "Tadbirlar",
+      "lead": "Tadbirlar kalendari",
+      "selectedDay": "Tanlangan kun",
+      "noEvents": "Bu kunda rejalashtirilgan tadbir yo‘q."
+    },
+    "admission": {
+      "title": "Qabul",
+      "lead": "1-sinfga qabul tartibi",
+      "stepsTitle": "Qabul bosqichlari",
+      "docsTitle": "Kerakli hujjatlar",
+      "faqTitle": "Ko‘p beriladigan savollar",
+      "govNote": "Rasmiy qabul davlat xizmatlari portali (my.gov.uz) orqali amalga oshiriladi. Aniq sanalar har yili e’lon qilinadi.",
+      "steps": [
+        "my.gov.uz portalida ro‘yxatdan o‘ting",
+        "Yashash manzilingiz bo‘yicha maktabni tanlang",
+        "Hujjatlarni yuklang va arizani yuboring",
+        "Maktabdan tasdiqni kuting",
+        "Belgilangan kunda hujjatlar asli bilan maktabga keling"
+      ],
+      "docs": [
+        "Bolaning tug‘ilganlik haqidagi guvohnomasi",
+        "Ota-ona (vasiy) pasporti nusxasi",
+        "Yashash manzilini tasdiqlovchi ma’lumotnoma",
+        "Tibbiy ma’lumotnoma (forma 063)",
+        "2 dona 3×4 rangli foto"
+      ]
+    },
+    "students": {
+      "title": "O‘quvchilarga",
+      "lead": "Dars jadvali, to‘garaklar va imkoniyatlar",
+      "scheduleTitle": "Dars jadvali",
+      "selectClass": "Sinfni tanlang",
+      "colTime": "Vaqt",
+      "clubsTitle": "To‘garaklar",
+      "olympiadsTitle": "Olimpiada va tanlovlar",
+      "libraryTitle": "Kutubxona"
+    },
+    "parents": {
+      "title": "Ota-onalarga",
+      "lead": "Foydali maslahatlar va qoidalar",
+      "tipsTitle": "Maslahatlar",
+      "committeeTitle": "Ota-onalar qo‘mitasi",
+      "safetyTitle": "Xavfsizlik qoidalari",
+      "appealTitle": "Murojaat tartibi"
+    },
+    "infrastructure": {
+      "title": "Infratuzilma",
+      "lead": "Bino, sharoitlar va inklyuziv muhit",
+      "inclusiveTitle": "Inklyuziv muhit",
+      "inclusiveText": "Kirishda pandus, koridorlarda taktil sariq yo‘lak va tutqichlar barcha o‘quvchilar uchun qulaylik yaratadi.",
+      "groundsTitle": "Obodonlashtirish"
+    },
+    "gallery": {
+      "title": "Galereya",
+      "lead": "Maktab suratlari",
+      "all": "Barchasi",
+      "bino": "Bino",
+      "foye": "Foye",
+      "hovli": "Hovli",
+      "infratuzilma": "Infratuzilma"
+    },
+    "documents": {
+      "title": "Hujjatlar",
+      "lead": "Me’yoriy hujjatlar va ichki tartib qoidalari",
+      "note": "Hujjat fayllari (PDF) admin tomonidan joylanadi.",
+      "download": "Yuklab olish"
+    },
+    "contact": {
+      "title": "Aloqa",
+      "lead": "Biz bilan bog‘laning",
+      "phone": "Telefon",
+      "telegram": "Telegram",
+      "address": "Manzil",
+      "addressValue": "Buxoro viloyati [aniq manzil to‘ldiriladi]",
+      "formTitle": "Murojaat yuborish",
+      "name": "Ismingiz",
+      "namePh": "To‘liq ismingiz",
+      "phoneField": "Telefon",
+      "subject": "Mavzu",
+      "subjectPh": "Murojaat mavzusi",
+      "message": "Xabar",
+      "messagePh": "Xabaringizni yozing…",
+      "success": "Murojaatingiz qabul qilindi!",
+      "errorRequired": "Iltimos, barcha majburiy maydonlarni to‘ldiring."
+    },
+    "faq": {
+      "title": "Savol-javoblar",
+      "lead": "Ko‘p beriladigan savollar"
+    },
+    "notFound": {
+      "title": "Sahifa topilmadi",
+      "code": "404",
+      "text": "Kechirasiz, siz qidirgan sahifa mavjud emas yoki ko‘chirilgan.",
+      "cta": "Bosh sahifaga qaytish"
+    }
+  }
+}

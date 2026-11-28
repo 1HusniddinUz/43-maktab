@@ -1,0 +1,12 @@
+{
+  "name": "43-maktab — Buxoro viloyati",
+  "short_name": "43-maktab",
+  "description": "Buxoro viloyati 43-umumiy o‘rta ta’lim maktabi rasmiy sayti",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f6f0",
+  "theme_color": "#0b2545",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

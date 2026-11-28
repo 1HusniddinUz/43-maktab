@@ -1,0 +1,219 @@
+{
+  "site": {
+    "name": "School No. 43",
+    "fullName": "Secondary School No. 43, Bukhara Region",
+    "tagline": "Knowledge is the foundation of the future"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "leadership": "Leadership",
+    "teachers": "Teachers",
+    "news": "News",
+    "events": "Events",
+    "admission": "Admission",
+    "students": "For students",
+    "parents": "For parents",
+    "infrastructure": "Infrastructure",
+    "gallery": "Gallery",
+    "documents": "Documents",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "menu": "Menu",
+    "groups": {
+      "school": "School",
+      "education": "Education",
+      "press": "Press",
+      "info": "Information"
+    }
+  },
+  "common": {
+    "readMore": "Read more",
+    "more": "More",
+    "all": "All",
+    "search": "Search",
+    "filter": "Filter",
+    "send": "Send",
+    "viewOnMap": "View on map",
+    "call": "Call",
+    "backHome": "Back to home",
+    "loading": "Loading…",
+    "category": "Category",
+    "date": "Date",
+    "noResults": "No results found",
+    "page": "Page",
+    "placeholderNote": "Sample data — to be verified"
+  },
+  "a11y": {
+    "title": "Accessibility",
+    "fontSize": "Font size",
+    "fontNormal": "Normal",
+    "fontLarge": "Large",
+    "fontXl": "Extra large",
+    "contrast": "High contrast",
+    "grayscale": "Grayscale mode",
+    "theme": "Dark mode",
+    "reset": "Reset",
+    "open": "Open accessibility panel",
+    "skip": "Skip to main content"
+  },
+  "home": {
+    "heroBadge": "Since 1991",
+    "heroCtaAbout": "About the school",
+    "heroCtaContact": "Get in touch",
+    "statsTitle": "The school in numbers",
+    "directorTitle": "A word from the principal",
+    "directorText": "Dear parents and students! The team of School No. 43 works so that every child can gain knowledge, grow and study in a safe environment. We invite you to cooperate with us and explore our website.",
+    "newsTitle": "Latest news",
+    "newsAll": "All news",
+    "eventsTitle": "Upcoming events",
+    "eventsAll": "Events calendar",
+    "galleryTitle": "Moments from school life",
+    "galleryAll": "Go to gallery",
+    "contactTitle": "Get in touch",
+    "contactText": "If you have questions — call us or leave a message."
+  },
+  "footer": {
+    "aboutTitle": "About the school",
+    "aboutText": "Secondary School No. 43 in the Bukhara Region — a place of knowledge, upbringing and an inclusive environment.",
+    "linksTitle": "Quick links",
+    "contactTitle": "Contact",
+    "mapTitle": "Address",
+    "rights": "All rights reserved.",
+    "madeNote": "Official information website"
+  },
+  "pages": {
+    "about": {
+      "title": "About the school",
+      "lead": "Our history, mission and values",
+      "historyTitle": "Our history",
+      "missionTitle": "Mission and values",
+      "mission": "To give every student a high-quality, modern and inclusive education, and to raise a patriotic, knowledgeable and independently thinking individual.",
+      "values": {
+        "quality": "Quality education",
+        "qualityText": "Modern methods and qualified teachers.",
+        "inclusive": "Inclusivity",
+        "inclusiveText": "Ramp and tactile paths — comfort for every child.",
+        "safety": "Safety",
+        "safetyText": "Supervision, turnstile and discipline.",
+        "respect": "Respect",
+        "respectText": "An environment of national values and mutual respect."
+      }
+    },
+    "leadership": {
+      "title": "Leadership",
+      "lead": "Meet the school administration",
+      "reception": "Reception days",
+      "receptionValue": "Monday–Friday, 09:00–17:00 [to be confirmed]"
+    },
+    "teachers": {
+      "title": "Teachers",
+      "lead": "Our teaching staff",
+      "searchPlaceholder": "Search by name or subject…",
+      "colName": "Full name",
+      "colSubject": "Subject",
+      "colCategory": "Category",
+      "colExperience": "Experience (yrs)"
+    },
+    "news": {
+      "title": "News",
+      "lead": "School news and announcements"
+    },
+    "events": {
+      "title": "Events",
+      "lead": "Events calendar",
+      "selectedDay": "Selected day",
+      "noEvents": "No events scheduled for this day."
+    },
+    "admission": {
+      "title": "Admission",
+      "lead": "Enrolment procedure for 1st grade",
+      "stepsTitle": "Admission steps",
+      "docsTitle": "Required documents",
+      "faqTitle": "Frequently asked questions",
+      "govNote": "Official admission is carried out through the public services portal (my.gov.uz). Exact dates are announced each year.",
+      "steps": [
+        "Register on the my.gov.uz portal",
+        "Choose a school by your place of residence",
+        "Upload the documents and submit the application",
+        "Wait for confirmation from the school",
+        "On the appointed day, bring the original documents to the school"
+      ],
+      "docs": [
+        "Child’s birth certificate",
+        "Copy of the parent’s (guardian’s) passport",
+        "Proof of residence",
+        "Medical certificate (form 063)",
+        "2 colour photos 3×4"
+      ]
+    },
+    "students": {
+      "title": "For students",
+      "lead": "Timetable, clubs and opportunities",
+      "scheduleTitle": "Lesson timetable",
+      "selectClass": "Select a class",
+      "colTime": "Time",
+      "clubsTitle": "Clubs",
+      "olympiadsTitle": "Olympiads and contests",
+      "libraryTitle": "Library"
+    },
+    "parents": {
+      "title": "For parents",
+      "lead": "Useful advice and rules",
+      "tipsTitle": "Advice",
+      "committeeTitle": "Parents’ committee",
+      "safetyTitle": "Safety rules",
+      "appealTitle": "How to submit a request"
+    },
+    "infrastructure": {
+      "title": "Infrastructure",
+      "lead": "Building, facilities and inclusive environment",
+      "inclusiveTitle": "Inclusive environment",
+      "inclusiveText": "A ramp at the entrance, a tactile yellow line and handrails in the corridors provide comfort for all students.",
+      "groundsTitle": "Landscaping"
+    },
+    "gallery": {
+      "title": "Gallery",
+      "lead": "Photos of the school",
+      "all": "All",
+      "bino": "Building",
+      "foye": "Foyer",
+      "hovli": "Yard",
+      "infratuzilma": "Infrastructure"
+    },
+    "documents": {
+      "title": "Documents",
+      "lead": "Regulatory documents and internal rules",
+      "note": "Document files (PDF) are uploaded by the administrator.",
+      "download": "Download"
+    },
+    "contact": {
+      "title": "Contact",
+      "lead": "Get in touch with us",
+      "phone": "Phone",
+      "telegram": "Telegram",
+      "address": "Address",
+      "addressValue": "Bukhara Region [exact address to be filled]",
+      "formTitle": "Send a message",
+      "name": "Your name",
+      "namePh": "Full name",
+      "phoneField": "Phone",
+      "subject": "Subject",
+      "subjectPh": "Message subject",
+      "message": "Message",
+      "messagePh": "Write your message…",
+      "success": "Your message has been received!",
+      "errorRequired": "Please fill in all required fields."
+    },
+    "faq": {
+      "title": "Q & A",
+      "lead": "Frequently asked questions"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "code": "404",
+      "text": "Sorry, the page you requested does not exist or has been moved.",
+      "cta": "Back to home"
+    }
+  }
+}

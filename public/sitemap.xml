@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>/maktab-haqida</loc><priority>0.8</priority></url>
+  <url><loc>/rahbariyat</loc><priority>0.7</priority></url>
+  <url><loc>/oqituvchilar</loc><priority>0.7</priority></url>
+  <url><loc>/yangiliklar</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/tadbirlar</loc><priority>0.7</priority></url>
+  <url><loc>/qabul</loc><priority>0.8</priority></url>
+  <url><loc>/oquvchilarga</loc><priority>0.7</priority></url>
+  <url><loc>/ota-onalarga</loc><priority>0.7</priority></url>
+  <url><loc>/infratuzilma</loc><priority>0.6</priority></url>
+  <url><loc>/galereya</loc><priority>0.6</priority></url>
+  <url><loc>/hujjatlar</loc><priority>0.5</priority></url>
+  <url><loc>/aloqa</loc><priority>0.7</priority></url>
+  <url><loc>/savollar</loc><priority>0.5</priority></url>
+</urlset>
