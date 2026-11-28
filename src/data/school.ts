@@ -50,7 +50,7 @@ export const school = {
   phoneHref: 'tel:+998997121141',
   telegram: 'https://t.me/Buxoro_t_43',
   telegramLabel: '@Buxoro_t_43',
-  map: 'https://yandex.uz/maps/-/CXgDrUPH',
+  map: 'https://yandex.uz/maps/-/CXgXEHPu',
 } as const
 
 /** Bosh sahifadagi raqamlar bloki uchun (DaisyUI stats) */
