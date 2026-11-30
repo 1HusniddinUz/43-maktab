@@ -129,28 +129,31 @@
 }
 
 .dark {
-  --background: #1c241a;
-  --foreground: #eef2ea;
-  --card: #2e3a28;
-  --card-foreground: #eef2ea;
-  --popover: #2e3a28;
-  --popover-foreground: #eef2ea;
-  --primary: #ccd9bd;
-  --primary-foreground: #1c241a;
-  --secondary: #37442c;
-  --secondary-foreground: #eef2ea;
-  --muted: #37442c;
-  --muted-foreground: #bccaa9;
-  --accent: #ed5f43;
-  --accent-foreground: #1c241a;
-  --destructive: #e06c6c;
-  --destructive-foreground: #1c241a;
-  --border: #434f38;
-  --input: #434f38;
-  --ring: #ed5f43;
+  /* Ochiq, "havodor" dark palitra:
+     yuzalar aniq 4 bosqichli zinapoya (fon < karta < muted < chegara),
+     shu sababli endi loyqa/bug'ilgan emas, kontrast baland. */
+  --background: #171e16;
+  --foreground: #f3f7ef;
+  --card: #222c1e;
+  --card-foreground: #f3f7ef;
+  --popover: #222c1e;
+  --popover-foreground: #f3f7ef;
+  --primary: #d6e2c6;
+  --primary-foreground: #171e16;
+  --secondary: #2d3927;
+  --secondary-foreground: #f3f7ef;
+  --muted: #2d3927;
+  --muted-foreground: #c8d4b9;
+  --accent: #f2765c;
+  --accent-foreground: #171e16;
+  --destructive: #ef7f7f;
+  --destructive-foreground: #171e16;
+  --border: #3e4c35;
+  --input: #3e4c35;
+  --ring: #f2765c;
 
-  --glass-bg: rgb(34 44 30 / 0.55);
-  --glass-border: rgb(156 175 136 / 0.22);
+  --glass-bg: rgb(34 44 30 / 0.5);
+  --glass-border: rgb(180 200 160 / 0.26);
 }
 
 @theme inline {
